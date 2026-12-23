@@ -11,8 +11,8 @@
   issue_page: ''
   venue_display: The 15th International Conference on Learning Representations (ICLR 2027), 2027
   authors_text: Yi Zhou, Yiwen Sun, Baichuan Mo
-  authors_html: Yi Zhou, Yiwen Sun, <strong class="author-me">Baichuan Mo</strong>
-  corresponding_authors: ''
+  authors_html: Yi Zhou, <span class="author-corresponding-name">Yiwen Sun</span><sup class="author-corresponding">*</sup>, <strong class="author-me">Baichuan Mo</strong><sup class="author-corresponding">*</sup>
+  corresponding_authors: Yiwen Sun, Baichuan Mo
   co_first_authors: ''
   pdf_url: ''
   external_url: https://openreview.net/forum?id=NGW8AF6sYF
