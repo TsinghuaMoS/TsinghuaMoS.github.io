@@ -34,13 +34,13 @@
     <p class="pub-venue">{{ venue }}</p>
     <div class="pub-actions">
       {% if pdf_href and pdf_href != "" %}
-      <a class="pub-action" href="{{ pdf_href }}">PDF</a>
+      <a class="pub-action pub-action-pdf" href="{{ pdf_href }}">PDF</a>
       {% endif %}
       {% if include.pub.external_url and include.pub.external_url != "" %}
       <a class="pub-action" href="{{ include.pub.external_url }}">{{ include.pub.external_label }}</a>
       {% endif %}
       {% if include.pub.code_url and include.pub.code_url != "" %}
-      <a class="pub-action" href="{{ include.pub.code_url }}">Code</a>
+      <a class="pub-action pub-action-code" href="{{ include.pub.code_url }}">Code</a>
       {% endif %}
       {% if include.pub.impact_factor and include.pub.impact_factor != "" %}
       <span class="pub-metric">IF {{ include.pub.impact_factor }}</span>

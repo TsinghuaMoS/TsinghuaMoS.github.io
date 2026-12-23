@@ -852,13 +852,13 @@ a:focus {
 }
 
 .pub-type {
-  background: $mos-tint;
-  color: $mos-blue;
+  background: #ede9fb;
+  color: #4f3aa7;
 }
 
 .pub-topic {
-  background: #eef3f8;
-  color: #435b75;
+  background: #e7f4f2;
+  color: #0b726f;
 }
 
 .pub-topic-accent {
@@ -940,18 +940,35 @@ a:focus {
   align-items: center;
   min-height: 28px;
   padding: 5px 10px;
-  border: 1px solid #d5deeb;
+  border: 1px solid $mos-outline;
   border-radius: 5px;
-  background: #f8fafc;
-  color: $mos-blue;
+  background: #f1f7ff;
   font-size: 13px;
   font-weight: 800;
 }
 
+.pub-action,
 .pub-action:hover,
 .pub-action:focus {
-  border-color: $mos-blue;
-  color: $mos-navy;
+  color: var(--action-color, $mos-blue);
+}
+
+.pub-action-pdf {
+  --action-color: #a53645;
+  border-color: #efc5c9;
+  background: #fff5f5;
+}
+
+.pub-action-code {
+  --action-color: #4f3aa7;
+  border-color: #d6cdf3;
+  background: #f7f5ff;
+}
+
+.pub-action:hover,
+.pub-action:focus {
+  border-color: currentColor;
+  background: #fff;
   text-decoration: none;
 }
 
@@ -961,8 +978,8 @@ a:focus {
 }
 
 .pub-metric-cas {
-  background: $mos-tint;
-  color: $mos-navy;
+  background: #e7eefb;
+  color: #2b4a8b;
   font-weight: 800;
 }
 
