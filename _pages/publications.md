@@ -24,7 +24,7 @@ alt_zh: "/publications/"
   <p>For the most recent publication list, please visit <a href="https://scholar.google.com/citations?user=ORhrfXoAAAAJ&hl=en"><strong><i class="ai ai-google-scholar"></i> Google Scholar</strong></a>.</p>
 </section>
 
-{% assign years = "2026,2025,2024,2023,2022,2021,2020,2019,2018,2017" | split: "," %}
+{% assign years = site.data.publist | map: "year" | compact | uniq | sort | reverse %}
 
 <!-- Journal Articles: cards grouped by year, with jump-nav and collapsible year groups -->
 {% assign journal_total = site.data.publist | where: "type", 2 | size %}
