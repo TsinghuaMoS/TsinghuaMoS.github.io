@@ -19,6 +19,12 @@
 
 \stepcounter{myCounter}
 \par\noindent\begin{minipage}{\linewidth}
+{\textcolor{gray}{[J\themyCounter, 2026]\;}}{\textbf{Order-consistent and topology-aware freight platoon reconfiguration} \href{https://doi.org/10.1016/j.cacaie.2026.100299}{\textcolor{cadmiumorange}{\faExternalLink}}}{\newline Yahui Li, \underline{Baichuan Mo}*, Mengchi Cai, Shen Li, Meng Li}{\newline \emph{Computer-Aided Civil and Infrastructure Engineering, 2026, 100299}}{{\; \keys{SCI} \keys{IF 9.2} \keys{Q1} \keys{Top} }}{}
+\end{minipage}\par\vspace{5.5pt}
+
+
+\stepcounter{myCounter}
+\par\noindent\begin{minipage}{\linewidth}
 {\textcolor{gray}{[J\themyCounter, 2026]\;}}{\textbf{Application of license plate recognition data in intelligent transportation systems: A review} \href{https://doi.org/10.1186/s12544-026-00788-3}{\textcolor{cadmiumorange}{\faExternalLink}}}{\newline Jiehui Ng, \underline{Baichuan Mo}, Lyuchao Liao, Ruimin Li*}{\newline \emph{European Transport Research Review, 2026, 18 (1), 27}}{{\; \keys{SCI} \keys{IF 4.2} \keys{Q3} }}{}
 \end{minipage}\par\vspace{5.5pt}
 
