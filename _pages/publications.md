@@ -94,7 +94,7 @@ alt_zh: "/publications/"
   </div>
 </section>
 
-<!-- Conference Papers: plain stacked list (no boxes), grouped by year -->
+<!-- Conference papers grouped by year, with cards for selected venues -->
 <section class="publication-list" id="conference">
   <h2 class="pub-section-title">Conference Papers</h2>
   <div class="pub-line-list">

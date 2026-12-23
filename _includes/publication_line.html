@@ -4,6 +4,11 @@
 {% elsif include.pub.external_url contains "https://openreview.net/forum?id=" %}
   {% assign pdf_href = include.pub.external_url | replace_first: "/forum?", "/pdf?" %}
 {% endif %}
+{% assign card_venues = "ICLR,ICML" | split: "," %}
+{% assign conference = include.pub.venue | split: "(" | last | split: " " | first %}
+{% if include.pub.paper_type == "C" and card_venues contains conference %}
+  {% include publication_card.html pub=include.pub conference=conference pdf_href=pdf_href %}
+{% else %}
 <div class="pub-line">
   <p class="pub-line-title">
     {% if include.pub.external_url and include.pub.external_url != "" %}<a href="{{ include.pub.external_url }}">{{ include.pub.title }}</a>{% else %}{{ include.pub.title }}{% endif %}
@@ -15,3 +20,4 @@
     {% if include.pub.code_url and include.pub.code_url != "" %}<a class="pub-line-link" href="{{ include.pub.code_url }}">[Code]</a>{% endif %}
   </p>
 </div>
+{% endif %}

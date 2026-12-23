@@ -804,8 +804,15 @@ a:focus {
   box-shadow: 0 8px 22px rgba(35, 50, 77, 0.05);
 }
 
-.pub-card-featured {
+.pub-card-featured,
+.pub-card-conference {
   border-left-color: #7254c7;
+}
+
+.pub-card-conference .author-me,
+.pub-card-conference .author-corresponding-name,
+.pub-card-conference .author-equal-name {
+  white-space: nowrap;
 }
 
 .pub-card-topline {

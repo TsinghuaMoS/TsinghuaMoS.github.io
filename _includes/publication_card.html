@@ -1,10 +1,26 @@
-<article class="pub-card{% if include.pub.featured %} pub-card-featured{% endif %}">
-  {% assign pdf_href = include.pub.pdf_url | relative_url | replace: "'", "%27" %}
+<article class="pub-card{% if include.pub.featured %} pub-card-featured{% endif %}{% if include.conference %} pub-card-conference{% endif %}">
+  {% assign oral = false %}
+  {% if include.conference %}
+    {% assign pdf_href = include.pdf_href %}
+    {% assign venue = include.pub.venue %}
+    {% if include.pub.issue_page contains "Oral Presentation" %}
+      {% assign oral = include.pub.issue_page %}
+    {% elsif include.pub.issue_page and include.pub.issue_page != "" %}
+      {% assign venue = venue | append: ", " | append: include.pub.issue_page %}
+    {% endif %}
+  {% else %}
+    {% assign venue = include.pub.venue_display %}
+    {% assign pdf_href = include.pub.pdf_url %}
+    {% if pdf_href and pdf_href != "" %}
+      {% assign pdf_href = pdf_href | relative_url | replace: "'", "%27" %}
+    {% endif %}
+  {% endif %}
   <div class="pub-card-main">
     <div class="pub-card-topline">
       {% if include.num %}<span class="pub-index">#{{ include.num }}</span>{% endif %}
-      <span class="pub-type">{{ include.pub.category_label }}</span>
+      <span class="pub-type">{{ include.conference | default: include.pub.category_label }}</span>
       {% if include.pub.category %}<span class="pub-topic">{{ include.pub.category }}</span>{% endif %}
+      {% if oral %}<span class="pub-topic pub-topic-accent">{{ oral }}</span>{% endif %}
       {% if include.pub.featured %}<span class="pub-topic pub-topic-accent">Featured</span>{% endif %}
     </div>
     <h3 class="pub-title">
@@ -15,9 +31,9 @@
       {% endif %}
     </h3>
     <p class="pub-authors">{{ include.pub.authors_html }}</p>
-    <p class="pub-venue">{{ include.pub.venue_display }}</p>
+    <p class="pub-venue">{{ venue }}</p>
     <div class="pub-actions">
-      {% if include.pub.pdf_url and include.pub.pdf_url != "" %}
+      {% if pdf_href and pdf_href != "" %}
       <a class="pub-action" href="{{ pdf_href }}">PDF</a>
       {% endif %}
       {% if include.pub.external_url and include.pub.external_url != "" %}
