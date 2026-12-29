@@ -750,7 +750,7 @@
   pdf_url: /documents/publication/journals/Modeling%20epidemic%20spreading%20through%20public%20transit%20using%20time-varying%20encounter%20network.pdf
   external_url: https://doi.org/10.1016/j.trc.2020.102893
   external_label: DOI
-  code_url: https://github.com/mbc96325/Epidemic-spreading-model-on-public-transit
+  code_url: ''
   impact_factor: '9.0'
   cas_quartile: Q1 Top
   if_sci: true
